@@ -1,0 +1,1 @@
+En este TP0 realizamos el ejercicio más típico al aprender un lenguaje: el "Hola Mundo!", en este caso en lenguaje C.
